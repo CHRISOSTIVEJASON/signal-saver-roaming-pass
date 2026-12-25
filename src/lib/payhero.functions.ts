@@ -35,7 +35,7 @@ export const initiateStkPush = createServerFn({ method: "POST" })
         ...(isChannel ? { channel_id: Number(data.channelId) } : { network_code: "63902", account_id: 13205 }),
         provider: isChannel ? "m-pesa" : "sasapay",
         external_reference: data.reference,
-        callback_url: "https://signal-saver-roaming-pass.lovable.app/api/public/payhero-callback",
+        callback_url: "https://globalnetworks.lovable.app/api/public/payhero-callback",
       };
       let res = await fetch("https://backend.payhero.co.ke/api/v2/payments", {
         method: "POST",
